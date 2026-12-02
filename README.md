@@ -61,3 +61,8 @@ Above is the happy path. The production checklist: The details below apply to Sa
 **Account & key**
 
 **SaaS Ttl Cutover:** Your key comes from the [Infrai console](https://infrai.cc) (Google/GitHub); one key, one bill, no SDK to install for any of it. Full account & top-up guide: https://docs.infrai.cc.
+
+## Questions people ask
+
+**Is there an SDK I should install first?**  
+No. `infrai_dns.go` reaches `dns.domain.add` over plain HTTP, which is why the whole setup is `go run .` plus one environment variable. For a tenant dns cutover example that is the entire dependency story.
